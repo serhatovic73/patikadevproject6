@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 80%;
+    margin: 10% auto;
+    padding: 10px;
+}
+a,strong,.article-1>form>input{
+    display: block;
+    margin: 10px auto;
+    text-decoration: none;
+}
+
+header, footer{
+margin:10px auto;
+text-align: center;
+padding: 20px;
+}
+main{
+ text-align: center;
+}
+main > h1:first-child{
+   font-size: large;
+text-align: center;}
+
+form > input {
+    width: 33%;
+}
+.logo{
+    margin: auto;
+
+}
+
+.article-1{
+    padding: 30px;
+    margin-bottom: 0;
+
+    background-color: rgb(205, 211, 218);
+
+}
+.article-1 h1,input{
+    margin-top: 5px;
+}
+
+
+.article-2{
+    width: 100%;
+}
+.box{
+margin: auto;
+float: left;
+width: 33.23%;
+height: 130px;
+margin-left: 0.1%;
+
+}
+
+.clear{
+    clear: both;
+}
+.bg-c-1{
+    background-color: aqua;
+}
+.bg-c-2{
+    background-color: rgb(62, 231, 231);
+}
+.bg-c-3{
+    background-color: rgb(50, 204, 204);
+}
+
+#d-inline-block{
+    display: inline-block;
+}
